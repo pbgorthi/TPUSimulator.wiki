@@ -4,3 +4,6 @@ The Renesas H8S TPU Simulator has been developed using JAVA Swing and is intende
 
 Following are some screenshots of the tool.
 
+![](https://github.com/pbgorthi/TPUSimulator/blob/master/misc/TPUSimulator1.png)
+
+![](https://github.com/pbgorthi/TPUSimulator/blob/master/misc/TPUSimulator2.png)
